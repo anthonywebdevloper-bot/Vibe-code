@@ -1,0 +1,31 @@
+{
+  "name": "Mehta Packers & Movers",
+  "short_name": "MPM",
+  "description": "India's Trusted Packers & Movers - Professional home shifting, office relocation, vehicle transportation, packing, storage, and logistics services across India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0057FF",
+  "theme_color": "#0057FF",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
